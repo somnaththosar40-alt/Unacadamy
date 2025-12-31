@@ -1,0 +1,20 @@
+body{
+          background:url(background.jpg)
+}
+h1{
+color:white;
+font-style:italic;
+font-size:20px;
+text-align:right;
+}
+
+ul{
+display:inline block;
+background-color:pink;
+width:600px;height;300px;
+font-size:50px
+text align:center;
+border:solid black;
+}
+{<a href="jay.html"><h1>Login</h1></a> 
+<a href="course.html" ><h1>Courses</h1></a> </nav> }
